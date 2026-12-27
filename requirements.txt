@@ -1,0 +1,4 @@
+# Runtime uses the Python standard library. Tested with Python 3.13 and SQLite 3.50.
+# External executable: Tesseract 5 with English data (see README.md).
+# Test runner only:
+pytest==9.2.0
